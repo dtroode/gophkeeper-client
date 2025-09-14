@@ -1,0 +1,10 @@
+version: 2
+issue-845-fix: true
+packages:
+  github.com/dtroode/gophkeeper-client/internal/model:
+    interfaces:
+      Cipher:
+        config:
+          dir: ./internal/mocks
+          outpkg: mocks
+

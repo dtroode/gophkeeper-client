@@ -1,0 +1,17 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  cmd = "go build -o ./tmp/main ./cmd/main.go"
+  bin = "./tmp/main"
+  include_dir = ["./", "../auth", "../api"]
+  include_ext = ["go", "mod", "sum", "proto"]
+  exclude_dir = ["tmp"]
+  poll = true
+  poll_interval = 1000
+
+[log]
+  time = true
+
+[screen]
+  clear_on_rebuild = true
